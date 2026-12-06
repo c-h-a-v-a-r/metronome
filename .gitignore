@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.certs/
+.server.log
+.server.pid
+tsconfig.tsbuildinfo
+*.local
